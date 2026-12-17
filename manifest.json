@@ -1,0 +1,27 @@
+{
+  "name": "コモンニッシ｜顧問の活動日誌とガイドラインのチェック",
+  "short_name": "コモンニッシ",
+  "description": "部の設定：部の名前・顧問・1日の上限（平日・休日）・週の休養日の数・休日の手当の目安の時間。記録：日付・はじまり／おわり（「いまから」ボタン）・場所（屋外／屋内）・種類（練習／練習試合／大会／合宿）・内容・参加人数・WBGT（何回でも、気温",
+  "id": "/komon-nisshi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0891b2",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
